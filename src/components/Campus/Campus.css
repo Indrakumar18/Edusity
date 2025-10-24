@@ -1,0 +1,29 @@
+.campus {
+    margin: 80px auto;
+    text-align: center;
+    width: 90%;
+}
+
+.gallary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.gallary img {
+    width: 23%;
+    border-radius: 10px;
+}
+
+/* media query */
+
+@media(max-width:800px){
+    .gallary{
+        flex-wrap: wrap;
+    }
+    .gallary img {
+        width: 48%;
+        margin-bottom: 25px;
+    }
+}
