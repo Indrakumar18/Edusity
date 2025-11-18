@@ -17,4 +17,12 @@ a{
     line-height: 1;
     cursor: pointer;
 }
+.dark-mode {
+  background-color: #121212;
+  color: white !important;
+}
+
+.dark-mode * {
+  color: white !important;
+}
 

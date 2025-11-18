@@ -15,6 +15,28 @@
     width: 23%;
     border-radius: 10px;
 }
+.butn {
+    background-color:rgb(43, 44, 46);
+    color:whitesmoke;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    border: 1px solid grey;
+    outline: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.butn:hover{
+    background:black;
+}
+
+.butn img {
+    width: 20px;
+    margin-left: 10px;
+}
 
 /* media query */
 
