@@ -52,7 +52,7 @@ function Contact() {
                     <input type='tel' name='Phone' placeholder='Enter your Number' required />
                     <label>Write your Message</label>
                     <textarea name='message' rows='6' placeholder='Enter your Message' required />
-                    <button type='submit' className='btn'>Submit Now <img src={white_arrow}/></button>
+                    <button type='submit' className='butn'>Submit Now <img src={white_arrow}/></button>
                 </form>
                 <span>{result}</span>
             </div>

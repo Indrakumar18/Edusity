@@ -17,7 +17,7 @@ function Campus() {
                 <img src={gallary_3} alt='' />
                 <img src={gallary_4} alt='' />
             </div>
-            <button className='btn'>See More Here <img src={white_arrow} alt='' /></button>
+            <button className='butn'>See More Here <img src={white_arrow} alt='' /></button>
         </div>
     )
 }

@@ -18,23 +18,27 @@ nav {
 nav ul li {
     display: inline-block;
     list-style: none;
-    margin: 5px 20px;
+    margin: 5px 8px;
     font-size: 16px;
 }
 
+nav ul {
+    padding-left: 400px;
+}
+
 .container {
-    padding-left: 10%;
-    padding-right: 10%;
+    padding-left: 5%;
+    padding-right: 5%;
 }
 
 .btn {
-    background-color:gray;
-    color: black;
+    background-color: transparent;
+    color: whitesmoke;
     padding: 5px 10px;
     font-size: 16px;
     border-radius: 30px;
     cursor: pointer;
-    border: 0;
+    border: 1px solid grey;
     outline: 0;
     display: inline-flex;
     align-items: center;
@@ -42,61 +46,106 @@ nav ul li {
 
 }
 
+.btn:hover {
+    background: rgba(0, 15, 150, 0.3);
+}
+
 .btn img {
     width: 20px;
     margin-left: 10px;
 }
-.dark-nav{
-    background-color:blue;
+
+.dark-nav {
+    background-color: blue;
     transition: 0.5s;
 }
-.menu-icon{
+
+.menu-icon {
     display: none;
 }
+
+.dark {
+    width: 40px;
+    filter: invert(1);
+}
+
+/* Entire website dark mode */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* Navbar dark mode */
+.dark-mode nav {
+    background-color: #1a1a1a !important;
+}
+
+/* Text links */
+.dark-mode .btn,
+.dark-mode li a {
+    color: white !important;
+}
+
+/* Smooth transition */
+body,
+nav,
+.container {
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+
 /* media query */
 
-@media (max-width: 1100px){
-     .container{
+@media (max-width: 1100px) {
+    .container {
         padding-left: 5%;
         padding-right: 5%;
     }
 }
-@media (max-width: 1000px){
-    .logo{
-            width: 150px;
+
+@media (max-width: 1000px) {
+    .logo {
+        width: 150px;
     }
+
     nav ul li {
-            margin: 10px 15px;
+        margin: 10px 15px;
     }
 }
-@media (max-width: 840px){
-    nav{
-            padding: 15px 0;
+
+@media (max-width: 840px) {
+    nav {
+        padding: 15px 0;
     }
-    nav ul{
+
+    nav ul {
         position: fixed;
         top: 0;
         right: 0;
-        background:mediumpurple;
+        background: mediumpurple;
         z-index: -1;
         width: 200px;
         padding-top: 70px;
         transition: 0.5s;
         bottom: 0;
     }
-    nav ul li{
+
+    nav ul li {
         display: block;
         margin: 20px 40px;
     }
-    .menu-icon{
+
+    .menu-icon {
         display: block;
         width: 20px;
         margin: 10px 5px;
         padding: 10px 0;
-        cursor:pointer;
+        cursor: pointer;
 
     }
-    .menu-btn{
+
+    .menu-btn {
         right: -200px;
     }
 }
